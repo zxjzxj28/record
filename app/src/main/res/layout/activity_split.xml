@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/ll_title"
+        layout="@layout/item_title" />
+
+    <LinearLayout
+        android:id="@+id/rg_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ll_title"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_min"
+            style="@style/txt_item"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:text="@string/set_split_min" />
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_parent_height"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/min_sub"
+                style="@style/btn"
+                android:layout_width="120dp"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/description_min_sub"
+                android:text="@string/set_sub" />
+
+            <TextView
+                android:id="@+id/min_add"
+                style="@style/btn"
+                android:layout_width="120dp"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:contentDescription="@string/description_min_add"
+                android:text="@string/set_add" />
+
+            <EditText
+                android:id="@+id/et_min"
+                style="@style/txt_input"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginVertical="8dp"
+                android:layout_toStartOf="@id/min_add"
+                android:layout_toEndOf="@id/min_sub"
+                android:background="@android:drawable/editbox_dropdown_light_frame"
+                android:contentDescription="@string/description_edit_min"
+                android:gravity="center"
+                android:text="20" />
+
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/shape_drive_item_line"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:id="@+id/tv_max"
+            style="@style/txt_item"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:text="@string/set_split_max" />
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_parent_height"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/max_sub"
+                style="@style/btn"
+                android:layout_width="120dp"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/description_max_sub"
+                android:text="@string/set_sub" />
+
+            <TextView
+                android:id="@+id/max_add"
+                style="@style/btn"
+                android:layout_width="120dp"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:contentDescription="@string/description_max_add"
+                android:text="@string/set_add" />
+
+            <EditText
+                android:id="@+id/et_max"
+                style="@style/txt_input"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginVertical="8dp"
+                android:layout_toStartOf="@id/max_add"
+                android:layout_toEndOf="@id/max_sub"
+                android:background="@android:drawable/editbox_dropdown_light_frame"
+                android:contentDescription="@string/description_edit_max"
+                android:gravity="center"
+                android:text="20" />
+
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/shape_drive_item_line"
+            android:importantForAccessibility="no" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/btn_parent_height"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginVertical="10dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="6dp">
+
+        <TextView
+            android:id="@+id/tv_submit"
+            style="@style/btn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/app_submit" />
+    </LinearLayout>
+</RelativeLayout>

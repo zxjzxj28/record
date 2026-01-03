@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ll_stop"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dialog_bg"
+    android:contentDescription="@string/record_click_stop">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="20dp"
+        android:background="@drawable/shape_button"
+        android:importantForAccessibility="noHideDescendants"
+        android:orientation="vertical"
+        tools:ignore="UselessParent">
+
+        <TextView
+            android:id="@+id/tv_word"
+            style="@style/txt_item"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/iv_stop"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:ellipsize="end"
+            android:focusable="false"
+            android:importantForAccessibility="no"
+            android:maxLines="10"
+            android:paddingHorizontal="32dp"
+            android:textSize="@dimen/txt_normal" />
+
+        <ImageView
+            android:id="@+id/iv_stop"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerInParent="true"
+            android:focusable="false"
+            android:importantForAccessibility="no"
+            android:src="@mipmap/stop" />
+
+        <TextView
+            style="@style/txt_item"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/iv_stop"
+            android:layout_centerHorizontal="true"
+            android:layout_marginHorizontal="16dp"
+            android:focusable="false"
+            android:importantForAccessibility="no"
+            android:paddingVertical="20dp"
+            android:text="@string/app_stop"
+            android:textSize="@dimen/btn_super" />
+
+    </RelativeLayout>
+
+</FrameLayout>

@@ -1,0 +1,109 @@
+plugins {
+    id 'com.android.application'
+}
+
+def releaseTime() {
+    return new Date().format("yyMMdd", TimeZone.getTimeZone("GMT+8"))
+}
+
+android {
+    compileSdkVersion 30
+
+    defaultConfig {
+        applicationId "edu.zju.record"
+        minSdkVersion 24
+        targetSdkVersion 30
+        versionCode 1
+        versionName releaseTime()
+        multiDexEnabled true
+        ndk {
+            //选择要添加的对应 cpu 类型的 .so 库。
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+            // 还可以添加 'x86', 'x86_64', 'mips', 'mips64'
+        }
+    }
+
+    signingConfigs {
+        release {
+            keyAlias project.key_alias
+            keyPassword project.key_password
+            storeFile file(project.key_file)
+            storePassword project.store_password
+        }
+        debug {
+            keyAlias project.key_alias
+            keyPassword project.key_password
+            storeFile file(project.key_file)
+            storePassword project.store_password
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            zipAlignEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+        debug {
+            minifyEnabled false
+            zipAlignEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            def fileName = "金句诵读" + defaultConfig.versionName + ".apk"
+            def outFile = output.outputFile
+            if (outFile != null && outFile.name.endsWith('.apk')) {
+                outputFileName = new File(outFile.parent, fileName).getName()
+            }
+        }
+
+        variant.assemble.doLast {
+            variant.outputs.all { output ->
+                delete output.outputFile.parent + "/output.json"
+            }
+        }
+    }
+}
+
+def room_version = "2.3.0"
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'com.google.android.material:material:1.2.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.1'
+
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor "androidx.room:room-compiler:$room_version"
+
+    //pdf读取
+    implementation 'com.tom_roush:pdfbox-android:1.8.10.3'
+    //word读取
+//    implementation group: 'com.android.support', name: 'multidex', version: '1.0.3'
+    implementation group: 'commons-codec', name: 'commons-codec', version: '1.14'
+    implementation group: 'org.apache.poi', name: 'poi', version: '3.9'
+    implementation group: 'org.apache.poi', name: 'poi-ooxml', version: '3.9'
+    implementation group: 'org.apache.poi', name: 'poi-ooxml-schemas', version: '3.9'
+    implementation group: 'org.apache.poi', name: 'poi-scratchpad', version: '3.9'
+    implementation group: 'org.apache.xmlbeans', name: 'xmlbeans', version: '2.3.0'
+    implementation group: 'dom4j', name: 'dom4j', version: '1.6.1'
+    implementation group: 'stax', name: 'stax-api', version: '1.0.1'
+
+    implementation 'com.alibaba:fastjson:1.2.21'
+    implementation files('libs/AIKit.aar')
+    implementation "androidx.multidex:multidex:2.0.1"
+
+    implementation 'com.arthenica:mobile-ffmpeg-full:4.4'
+    implementation 'com.squareup.okhttp3:okhttp:3.11.0'
+}

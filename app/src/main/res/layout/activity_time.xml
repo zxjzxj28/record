@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/ll_title"
+        layout="@layout/item_title" />
+
+    <LinearLayout
+        android:id="@+id/rg_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ll_title"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_time"
+            style="@style/txt_item"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:tag="@string/tag_speed_1"
+            android:text="@string/set_time_tip" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_parent_height"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_sub"
+                style="@style/btn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="16dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/description_time_sub"
+                android:tag="@string/tag_speed_2"
+                android:text="@string/set_sub" />
+
+            <TextView
+                android:id="@+id/tv_add"
+                style="@style/btn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="@string/description_time_add"
+                android:tag="@string/tag_speed_2"
+                android:text="@string/set_add" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/shape_drive_item_line"
+            android:importantForAccessibility="no" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/btn_parent_height"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginVertical="10dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="6dp">
+
+        <TextView
+            android:id="@+id/tv_submit"
+            style="@style/btn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/app_submit" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">金句诵读</string>
+    <string name="app_home">金句诵读（主界面）</string>
+
+    <string name="file_all">全部文档</string>
+    <string name="file_un">未录制完</string>
+    <string name="file_done">已录制完</string>
+    <string name="file_add">添加文档</string>
+    <string name="file_add_title">添加文档（步骤1/7）</string>
+    <string name="file_edit">重新编辑本文档</string>
+    <string name="file_del">删除本文档</string>
+    <string name="file_title">文档名</string>
+    <string name="file_content">文档内容</string>
+    <string name="file_split">分句管理</string>
+    <string name="file_split_title">分句效果预览（步骤2/7）</string>
+    <string name="file_split_tips">为保证录音质量，请尽量控制每条分句字数不低于16个字</string>
+
+    <string name="word_list">文档句子列表</string>
+    <string name="word_record_title">文档句子录制（步骤5/7）</string>
+    <string name="word_list_title">文档句子列表（步骤4/7）</string>
+    <string name="word_list_tip">进入文档句子列表准备录制</string>
+    <string name="word_all">全部句子</string>
+    <string name="word_un">未录制完</string>
+    <string name="word_done">已录制完</string>
+    <string name="word_follow">演讲跟读模式</string>
+    <string name="word_record">首次录音</string>
+    <string name="word_pre">上一句</string>
+    <string name="word_next">下一句</string>
+
+    <string name="record_list">候选音频</string>
+    <string name="record_current">当前播放：</string>
+    <string name="record_play_one_by_one">逐句播放录音\n检查录制情况</string>
+    <string name="record_re">重新录制本句</string>
+    <string name="record_compose">合成录音</string>
+    <string name="record_play_whole">合成结果试听、保存与分享</string>
+    <string name="record_play_whole_title">合成结果试听、保存与分享（步骤7/7）</string>
+    <string name="record_save_file">保存文件</string>
+    <string name="record_share_file">分享文件</string>
+    <string name="record_click_stop">点击停止</string>
+
+    <string name="set">设置</string>
+    <string name="set_speed">播报语速设置</string>
+    <string name="set_split">文档分句设置</string>
+    <string name="set_time">提示音延迟设置</string>
+    <string name="set_time_tip">提示音延迟时长：</string>
+    <string name="set_split_min">最小字数：</string>
+    <string name="set_split_max">最大字数：</string>
+    <string name="set_sub">减小</string>
+    <string name="set_add">增大</string>
+    <string name="set_out">备份数据导出</string>
+    <string name="set_in">备份数据导入</string>
+    <string name="set_command">语音控制命令列表</string>
+    <string name="set_sex">播报音色设置</string>
+    <string name="set_new">重置新手提示模式</string>
+    <string name="set_auto">自动保存录音文件</string>
+    <string name="set_version">版本</string>
+
+    <string name="app_search">搜索</string>
+    <string name="app_lister_compose">录音试听与合成</string>
+    <string name="app_lister_title">录音试听合成与音频分享（步骤6/7）</string>
+    <string name="app_lister_compose_tip">开始录音试听合成与音频分享</string>
+    <string name="app_record_progress">录制进度:</string>
+    <string name="app_play_tts">播放原文</string>
+    <string name="app_play_tts_stop">停止播放</string>
+    <string name="app_play_record">候选音频选择</string>
+    <string name="app_compose">录音完成\n试听检查</string>
+    <string name="app_submit_select">确认</string>
+    <string name="app_import">从系统导入文件</string>
+    <string name="app_split">开始分句</string>
+    <string name="app_save">完成并保存分句</string>
+    <string name="app_open">开</string>
+    <string name="app_close">关</string>
+    <string name="app_men">男声</string>
+    <string name="app_women">女声</string>
+    <string name="app_cancel">取消</string>
+    <string name="app_submit">确定</string>
+    <string name="app_back">返回</string>
+    <string name="app_play">播放</string>
+    <string name="app_pause">暂停</string>
+    <string name="app_stop">停止</string>
+    <string name="app_outing">数据导出中，请稍候</string>
+    <string name="app_importing">数据导入中，请稍候</string>
+    <string name="app_auto_save_title">录音文件名称</string>
+    <string name="app_loading">数据加载中...</string>
+    <string name="app_tip_file_delete">确定要删除该文档吗</string>
+    <string name="app_tip_help">当前页面支持的命令列表为：</string>
+    <string name="app_tip_help_err">未识别到当前命令</string>
+    <string name="app_record_tip">滴声后开始录制，双击停止</string>
+    <string name="app_listen_result">试听合成结果</string>
+    <string name="app_listen_stop">停止播放</string>
+
+    <string name="state_loading">数据加载中</string>
+
+    <string name="err_title_empty">请输入文档名和文档内容后再进行分句操作</string>
+    <string name="err_content_empty">请输入文档名和文档内容后再进行分句操作</string>
+    <string name="err_split_title_empty">文章标题缺失，请返回重试</string>
+    <string name="err_split_content_empty">请输入文章内容</string>
+    <string name="err_file_title_empty">请输入录音文件名称</string>
+
+    <string name="tag_speed_1">10</string>
+    <string name="tag_speed_2">20</string>
+    <string name="tag_speed_3">30</string>
+    <string name="tag_speed_4">40</string>
+    <string name="tag_speed_5">50</string>
+    <string name="tag_speed_6">60</string>
+    <string name="tag_speed_7">70</string>
+    <string name="tag_speed_8">80</string>
+    <string name="tag_speed_9">90</string>
+    <string name="tag_speed_10">100</string>
+
+    <string name="description_img_set">设置按钮</string>
+    <string name="description_edit_title">标题输入框</string>
+    <string name="description_edit_content">内容输入框</string>
+    <string name="description_edit_search">搜索框</string>
+    <string name="description_link_set">点击跳转到设置页面</string>
+    <string name="description_link_finish">点击关闭当前页面</string>
+    <string name="description_edit_time">提示音延时时长显示框</string>
+    <string name="description_edit_min">分句字数最小字数输入框</string>
+    <string name="description_edit_max">分句字数最大字数输入框</string>
+    <string name="description_min_sub">减小最小字数</string>
+    <string name="description_min_add">增大最小字数</string>
+    <string name="description_max_sub">减小最大字数</string>
+    <string name="description_max_add">增大最大字数</string>
+    <string name="description_time_sub">减小延迟时长</string>
+    <string name="description_time_add">增大延迟时长</string>
+
+    <string name="speak_tip_split_finish">已完成分句</string>
+    <string name="speak_tip_records_finish">已播放完毕</string>
+    <string name="speak_tip_compose_success">合成已完成</string>
+    <string name="speak_tip_compose_fail">合成失败</string>
+
+</resources>

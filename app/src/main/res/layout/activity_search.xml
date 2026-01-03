@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/ll_title"
+        layout="@layout/item_title" />
+
+    <EditText
+        android:id="@+id/et_input"
+        style="@style/txt_input"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@id/ll_title"
+        android:layout_marginHorizontal="16dp"
+        android:background="@android:drawable/editbox_dropdown_light_frame"
+        android:contentDescription="@string/description_edit_search"
+        android:maxLines="1" />
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignTop="@id/et_input"
+        android:layout_alignEnd="@id/et_input"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:focusable="false"
+        android:src="@android:drawable/ic_search_category_default" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_input"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="16dp"
+        android:fadingEdge="none"
+        android:importantForAccessibility="no" />
+
+
+</RelativeLayout>

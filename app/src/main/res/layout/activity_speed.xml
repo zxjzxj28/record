@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/ll_title"
+        layout="@layout/item_title" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/ll_title"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:fadingEdge="none"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/rg_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_1"
+                android:text="语速1"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_2"
+                android:text="语速2"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_3"
+                android:text="语速3"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_4"
+                android:text="语速4"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_5"
+                android:text="语速5"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_6"
+                android:text="语速6"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_7"
+                android:text="语速7"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_8"
+                android:text="语速8"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_9"
+                android:text="语速9"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+
+
+            <TextView
+                style="@style/radio_btn_right"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/item_height"
+                android:tag="@string/tag_speed_10"
+                android:text="语速10"
+                app:drawableBottomCompat="@drawable/shape_drive_item_line" />
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

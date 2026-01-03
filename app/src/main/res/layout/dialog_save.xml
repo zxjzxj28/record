@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dialog_bg">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="30dp"
+        android:background="@drawable/shape_dialog_background"
+        android:elevation="20dp"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:id="@+id/tv_title"
+            style="@style/txt_item"
+            android:layout_marginTop="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingVertical="10dp"
+            android:layout_marginHorizontal="16dp"
+            android:text="@string/app_auto_save_title" />
+        <EditText
+            android:id="@+id/et_title"
+            style="@style/txt_input"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/tv_title"
+            android:layout_marginHorizontal="16dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:contentDescription="@string/description_edit_title"
+            android:inputType="text"
+            android:maxLines="1" />
+        <LinearLayout
+            android:id="@+id/ll_btn"
+            android:layout_below="@id/et_title"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_parent_height"
+            android:layout_marginHorizontal="6dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="6dp">
+
+            <TextView
+                android:id="@+id/tv_submit"
+                style="@style/btn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/app_submit" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</FrameLayout>
